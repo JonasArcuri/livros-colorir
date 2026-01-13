@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livro de Colorir - Animais Fofinhos | PDF para Imprimir</title>
+    <meta name="description"
+        content="Aprenda e divirta-se colorindo! PDF pronto para imprimir com animais fofinhos para crianças de 2 a 5 anos.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="shortcut icon" href="Favicon.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 1. Top Bar Fixa -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <p>🎉 Oferta Especial por Tempo Limitado!</p>
+            <a href="#" class="btn-whatsapp-small js-whatsapp-btn">Quero no WhatsApp <i class="icon-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <!-- 2. Hero Section -->
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="hero-tag">Para crianças de 2 a 5 anos</span>
+                <h1>Aprenda e divirta-se colorindo com <span class="highlight">Animais Fofinhos!</span></h1>
+                <p class="hero-sub">PDF pronto para imprimir — ideal para desenvolver a criatividade dos pequenos longe
+                    das telas.</p>
+
+                <div class="hero-actions">
+                    <a href="#oferta" class="btn-primary">Comprar agora (Promoção)</a>
+                    <a href="#" class="btn-secondary js-whatsapp-btn">Tirar dúvidas no WhatsApp</a>
+                </div>
+
+                <div class="chips">
+                    <span class="chip">✨ Entrega imediata</span>
+                    <span class="chip">🖨️ Imprima quantas vezes quiser</span>
+                    <span class="chip">✏️ Traços fáceis</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- PLACEHOLDER: Imagem Mockup do Livro/Tablet -->
+                <!-- Sugestão: Use uma imagem de 600x600px transparente de um tablet ou folhas impressas -->
+                <img src="Capa-Colorida.png" alt="Capa do Livro de Colorir Animais Fofinhos" class="img-mockup">
+            </div>
+        </div>
+
+        <!-- Decoration Waves -->
+        <div class="wave-bottom">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M0 60L60 55C120 50 240 40 360 45C480 50 600 70 720 75C840 80 960 70 1080 60C1200 50 1320 40 1380 35L1440 30V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0V60Z"
+                    fill="#FFF8F0" />
+            </svg>
+        </div>
+    </header>
+
+    <!-- 3. Prova Visual (Galeria) -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Dê uma olhadinha por dentro 👀</h2>
+            <p class="section-subtitle">Desenhos simples e encantadores para prender a atenção.</p>
+
+            <div class="gallery-grid">
+                <!-- PLACEHOLDER: Imagens das páginas do livro -->
+                <!-- Tamanho sugerido: 400x400px ou A4 ratio -->
+                <div class="gallery-item"><img src="Leãozinho.png" alt="Desenho Leão" onclick="openLightbox(this)">
+                </div>
+                <div class="gallery-item"><img src="Girafinha.png" alt="Desenho Girafa" onclick="openLightbox(this)">
+                </div>
+                <div class="gallery-item"><img src="Elefantinho.png" alt="Desenho Elefante"
+                        onclick="openLightbox(this)"></div>
+                <div class="gallery-item"><img src="Gatinhos.png" alt="Desenho Gato" onclick="openLightbox(this)"></div>
+                <div class="gallery-item"><img src="Cachorrinho.png" alt="Desenho Cachorro"
+                        onclick="openLightbox(this)"></div>
+                <div class="gallery-item"><img src="Ursinho.png" alt="Desenho Urso" onclick="openLightbox(this)"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Benefícios -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">Por que seu filho vai amar? ❤️</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="icon">🎨</div>
+                    <h3>Estimula a Criatividade</h3>
+                    <p>Liberdade para escolher as cores e criar mundos mágicos.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">✍️</div>
+                    <h3>Coordenação Motora</h3>
+                    <p>Ajuda no desenvolvimento do controle das mãos e traços.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">🧘</div>
+                    <h3>Mais Concentração</h3>
+                    <p>Atividade calma que melhora o foco e relaxa a mente.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">📵</div>
+                    <h3>Longe das Telas</h3>
+                    <p>Uma alternativa saudável e divertida aos tablets e celulares.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Como Funciona -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">É muito fácil começar 🚀</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h4>Você Compra</h4>
+                    <p>Pagamento seguro e aprovação rápida.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h4>Recebe o PDF</h4>
+                    <p>O arquivo chega na hora no seu WhatsApp ou E-mail.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h4>Imprime e Colore</h4>
+                    <p>Abra o arquivo, imprima em casa e divirta-se!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Para Quem É / Não É -->
+    <section class="who-is">
+        <div class="container who-grid">
+            <div class="who-box for-who">
+                <h3>✅ Para quem é este livro?</h3>
+                <ul>
+                    <li>Para pais que querem atividades educativas.</li>
+                    <li>Para crianças de 2 a 5 anos iniciando na pintura.</li>
+                    <li>Para quem busca momentos de qualidade em família.</li>
+                </ul>
+            </div>
+            <div class="who-box not-for-who">
+                <h3>❌ Para quem não é?</h3>
+                <ul>
+                    <li>Para quem busca desenhos ultra complexos (adultos).</li>
+                    <li>Para quem espera receber um livro físico pelos correios.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Oferta + Escassez -->
+    <section id="oferta" class="offer-section">
+        <div class="container">
+            <div class="offer-card">
+                <div class="best-seller-badge">⭐ Mais Vendido da Semana</div>
+
+                <h2>Garanta o seu PDF agora mesmo!</h2>
+                <p class="offer-warning">⚠️ Promoção por tempo limitado. Sujeito a virada de lote.</p>
+
+                <!-- Timer -->
+                <div class="countdown-container">
+                    <p>A oferta acaba em:</p>
+                    <div class="countdown" id="countdown">15:00</div>
+                </div>
+
+                <!-- Stock Bar -->
+                <div class="stock-container">
+                    <div class="stock-text">
+                        <span>Lote Promocional</span>
+                        <span id="stock-count">17/50 restantes</span>
+                    </div>
+                    <div class="stock-bar-bg">
+                        <div class="stock-bar-fill" id="stock-bar"></div>
+                    </div>
+                </div>
+
+                <div class="price-box">
+                    <span class="price-old">De R$ 49,90</span>
+                    <span class="price-new">Por apenas R$ 19,90</span>
+                </div>
+
+                <a href="#" class="btn-primary btn-large js-whatsapp-btn">Quero meu PDF agora ➔</a>
+
+                <div class="payment-icons">
+                    <span>🔒 Pagamento Seguro</span>
+                    <span>💳 Pix e Cartão</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Bônus -->
+    <section class="bonuses">
+        <div class="container">
+            <h2 class="section-title">🎁 Presentes Exclusivos</h2>
+            <div class="bonus-grid">
+                <div class="bonus-item">
+                    <div class="bonus-img">
+                        <img src="Capa-1.png" alt="Capa Bônus"
+                            onclick="openLightbox(this)">
+                    </div>
+                    <div class="bonus-info">
+                        <h3>Bônus 1: Capas Coloridas</h3>
+                        <p>Páginas extras de capas para personalizar o livrinho do seu filho.</p>
+                        <span class="bonus-tag">Grátis</span>
+                    </div>
+                </div>
+                <div class="bonus-item">
+                    <div class="bonus-img">
+                        <img src="Certificado-Artista.png" alt="Certificado Bônus" onclick="openLightbox(this)">
+                    </div>
+                    <div class="bonus-info">
+                        <h3>Bônus 2: Certificado de Artista</h3>
+                        <p>Um lindo certificado para imprimir e premiar o pequeno artista.</p>
+                        <span class="bonus-tag">Grátis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Depoimentos -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">O que as mamães e papais dizem 💬</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Meu filho amou! Os desenhos são super fáceis de pintar."</p>
+                    <span class="author">— Ana P.</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Salvou minha tarde chuvosa. Imprimi e eles ficaram horas entretidos."</p>
+                    <span class="author">— Marcos S.</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Ótimo custo benefício. Recomendo muito!"</p>
+                    <span class="author">— Júlia M.</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Adorei o bônus do certificado, minha filha ficou toda orgulhosa."</p>
+                    <span class="author">— Carla D.</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Simples e prático. Chegou na hora no meu email."</p>
+                    <span class="author">— Pedro H.</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Lindos desenhos. Parabéns pelo capricho!"</p>
+                    <span class="author">— Família Lima</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Garantia -->
+    <section class="guarantee">
+        <div class="container">
+            <div class="guarantee-box">
+                <div class="seal">🛡️</div>
+                <h3>Satisfação Garantida</h3>
+                <p>Se tiver qualquer problema com o arquivo, nós devolvemos o seu dinheiro. Risco zero!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">Como eu recebo o livro? <span class="arrow">▼</span></button>
+                    <div class="accordion-body">O envio é digital. Assim que o pagamento confirma, você recebe o link
+                        para baixar o PDF no seu e-mail ou WhatsApp.</div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Posso imprimir quantas vezes quiser? <span
+                            class="arrow">▼</span></button>
+                    <div class="accordion-body">Sim! O arquivo é seu para sempre. Pode imprimir em casa ou na gráfica,
+                        quantas cópias precisar.</div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Funciona no celular? <span class="arrow">▼</span></button>
+                    <div class="accordion-body">Sim, você pode abrir o PDF no celular, tablet ou computador.</div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Para qual idade é indicado? <span class="arrow">▼</span></button>
+                    <div class="accordion-body">Recomendamos principalmente para crianças de 2 a 5 anos, pois os traços
+                        são mais grossos e os desenhos mais simples.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. CTA Final -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Pronto para começar a diversão?</h2>
+            <p>Garanta o kit completo com bônus agora mesmo!</p>
+            <a href="#" class="btn-primary btn-large js-whatsapp-btn">Quero meu PDF agora ➔</a>
+            <!-- Formulário Final Simples -->
+            <form class="simple-form" id="leadForm">
+                <p style="margin-bottom: 1rem; font-size: 0.9rem;">Ou preencha para iniciarmos o pedido pelo WhatsApp:
+                </p>
+                <input type="text" id="parentName" placeholder="Seu nome" required>
+                <input type="text" id="childAge" placeholder="Idade da criança" required>
+                <button type="submit" class="btn-secondary">Enviar Pedido</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 12. Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Livro de Colorir Animais Fofinhos. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <span>Produto Digital</span>
+                <span>Entrega via WhatsApp/E-mail</span>
+                <span>Uso Pessoal</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
